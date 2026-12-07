@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f6f2">
+  <meta name="description" content="Un calendario de Adviento con un pedacito de Panamá en cada sorpresa.">
+  <title>Diciembre contigo</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./calendar.js"></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="masthead">
+      <a href="./" class="wordmark"><span aria-hidden="true">✦</span> Diciembre contigo</a>
+      <span class="edition">ADVIENTO 2026 <span aria-hidden="true">🇵🇦</span></span>
+    </header>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span aria-hidden="true">♥</span> UN DETALLE PARA TI</p>
+        <h1 id="hero-title">Pensé en ti<span>.</span></h1>
+        <p>Un pedacito de Panamá en diciembre. Abre una ventanita cada día y descubre lo que guardé para ti.</p>
+        <button id="today-link" class="primary" type="button" hidden>Abre la de hoy <span aria-hidden="true">↗</span></button>
+      </div>
+      <div class="art" aria-hidden="true">
+        <span class="orbit orbit-one"></span><span class="orbit orbit-two"></span>
+        <span class="spark spark-one">✦</span><span class="spark spark-two">✦</span>
+        <span class="spark spark-three">✧</span><span class="spark spark-four">✷</span>
+        <div class="gift"><span class="bow"></span><span class="lid"></span><span class="box"></span><span class="ribbon"></span><span class="gift-tag">♥</span></div>
+      </div>
+    </section>
+    <section class="calendar" aria-labelledby="calendar-title">
+      <div class="calendar-heading">
+        <div><p class="eyebrow">01 — 24 DIC</p><h2 id="calendar-title">Las ventanitas</h2></div>
+        <p id="date-label" class="date-label"></p>
+      </div>
+      <div id="doors" class="doors"></div>
+      <noscript>Activa JavaScript para abrir las ventanitas.</noscript>
+    </section>
+    <footer>Hecho para ti <span aria-hidden="true">♥</span></footer>
+  </main>
+  <dialog id="door-dialog" aria-labelledby="door-title">
+    <form method="dialog"><button class="close" aria-label="Cerrar" autofocus>×</button></form>
+    <p id="door-date" class="eyebrow"></p>
+    <h2 id="door-title"></h2>
+    <p id="door-intro"></p>
+    <div id="game"></div>
+    <p id="game-status" class="game-status" role="status"></p>
+    <p id="door-note" class="door-note" tabindex="-1" hidden></p>
+    <div id="note-photo"></div>
+  </dialog>
+</body>
+</html>
